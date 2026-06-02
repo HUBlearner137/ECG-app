@@ -1,0 +1,6 @@
+{
+  "name": "EP-LOCATE PRECISION",
+  "description": "专为心内电生理专家设计的房颤与心律失常起源精确定位系统，包含病例管理、3D电解剖标测工作区、信号实验室及最终定位报告模块。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
